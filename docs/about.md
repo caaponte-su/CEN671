@@ -16,4 +16,4 @@ Below is a list of useful links and tutorials to get you started with these reso
 
 * [Basics of Python and Jupyter notebooks](https://colab.research.google.com/github/data-psl/lectures2020/blob/master/notebooks/01_python_basics.ipynb)
 * Dr. Jesse Bond has excellent tutorials on python. You can access them [here](https://jqbond.github.io/CEN587/Chapter1.html)
-* Two favorite code editors [VSCodium][https://vscodium.com/] and [Sublime Text](http://sublimetext.com)
+* Two favorite code editors [VSCodium](https://vscodium.com/) and [Sublime Text](http://sublimetext.com)
